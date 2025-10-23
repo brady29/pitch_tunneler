@@ -1,0 +1,18 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints
+
+# Environments
+.venv/
+.env
+
+# Databricks / Spark
+.metastore_db/
+spark-warehouse/
+.dbc
+.dlc
+
+# OS
+.DS_Store
+Thumbs.db
